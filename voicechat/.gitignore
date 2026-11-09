@@ -1,0 +1,16 @@
+node_modules
+dist
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+# native build outputs
+ios/App/Pods
+ios/App/App/public
+ios/App/build
+android/app/build
+android/.gradle
+android/app/src/main/assets/public
+android/app/google-services.json
+ios/App/App/GoogleService-Info.plist
